@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the archived release."
-title: "Range-Restricted Calibration Weighting: Code and Data"
+title: "Reproducibility Package for Range-Restricted Calibration Weighting: The Choice of Distance and the Sampling Design"
 type: software
 authors:
   - family-names: "Pervin"
