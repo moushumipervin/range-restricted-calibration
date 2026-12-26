@@ -68,3 +68,9 @@ Numbers quoted in the text:
   in this code (`polish = TRUE`, `adaptive_rho_interval = 50L`). osqp 1.0.0 still accepts `polish`, with a
   deprecation message.
 - With q_i = 1, `survey::calibrate` does not converge on 12 samples at gamma = 0.5 and 31 at gamma = 1.
+- 
+## License
+
+The code is released under the MIT License (see `LICENSE`). The data file
+`data/agpop.RData` comes from the R package SDAResources and stays under its
+own license, GPL-2 | GPL-3 (see `data/LICENSE`).
