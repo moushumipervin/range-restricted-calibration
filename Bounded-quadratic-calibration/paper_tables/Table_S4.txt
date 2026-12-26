@@ -1,0 +1,16 @@
+Bounded $L_2$ / GREG, $q_i\equiv1$ & 0.970 & 0.500 & 0.497 & 0.351 & 0.346\\
+ & {\scriptsize[0.947, 0.990]} & {\scriptsize[0.477, 0.523]} & {\scriptsize[0.475, 0.520]} & {\scriptsize[0.333, 0.371]} & {\scriptsize[0.329, 0.366]}\\
+Bounded $L_2$ / GREG, $q_i=d_i^{-1}$ & 0.970 & 0.818 & 0.814 & 0.720 & 0.707\\
+ & {\scriptsize[0.947, 0.990]} & {\scriptsize[0.796, 0.839]} & {\scriptsize[0.792, 0.834]} & {\scriptsize[0.695, 0.746]} & {\scriptsize[0.681, 0.734]}\\
+Bounded $L_2$ / GREG, $q_i=d_i^{-2}$ & 0.970 & 1.000 & 1.000 & 0.995 & 0.998\\
+ & {\scriptsize[0.947, 0.990]} & {\scriptsize[0.998, 1.002]} & {\scriptsize[0.998, 1.002]} & {\scriptsize[0.986, 1.003]} & {\scriptsize[0.988, 1.006]}\\
+Bounded $L_2$ / GREG, optimal & 0.970 & 1.000 & 1.000 & 0.992 & 0.994\\
+ & {\scriptsize[0.947, 0.990]} & {\scriptsize[0.998, 1.001]} & {\scriptsize[0.998, 1.001]} & {\scriptsize[0.985, 0.998]} & {\scriptsize[0.987, 1.001]}\\
+GREG, $q_i=d_i^{-2}$ / GREG, optimal & 1.000 & 1.062 & 1.068 & 1.120 & 1.164\\
+ & {\scriptsize[1.000, 1.000]} & {\scriptsize[1.041, 1.083]} & {\scriptsize[1.047, 1.089]} & {\scriptsize[1.089, 1.151]} & {\scriptsize[1.127, 1.200]}\\
+Bounded $L_2$, $q_i\equiv1$ / H\'ajek & 0.626 & 1.166 & 1.179 & 1.217 & 1.241\\
+ & {\scriptsize[0.597, 0.658]} & {\scriptsize[1.095, 1.241]} & {\scriptsize[1.107, 1.255]} & {\scriptsize[1.148, 1.291]} & {\scriptsize[1.170, 1.314]}\\
+Bounded $L_2$, $q_i=d_i^{-1}$ / bounded ET & 1.012 & 0.963 & 0.962 & 0.968 & 0.965\\
+ & {\scriptsize[1.009, 1.016]} & {\scriptsize[0.957, 0.968]} & {\scriptsize[0.956, 0.968]} & {\scriptsize[0.962, 0.973]} & {\scriptsize[0.959, 0.970]}\\
+Bounded $L_2$, $q_i=d_i^{-2}$ / bounded ET & 1.012 & 0.642 & 0.631 & 0.566 & 0.523\\
+ & {\scriptsize[1.009, 1.016]} & {\scriptsize[0.617, 0.666]} & {\scriptsize[0.607, 0.655]} & {\scriptsize[0.544, 0.589]} & {\scriptsize[0.502, 0.544]}\\
