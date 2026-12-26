@@ -10,7 +10,7 @@ authors:
 version: 1.0.0
 date-released: 2026-12-25
 repository-code: "https://github.com/moushumipervin/range-restricted-calibration"
-license: GPL-3.0-only
+license: MIT
 abstract: >
   R code for range-restricted L2 calibration in survey sampling: simulation
   study, application to the U.S. Census of Agriculture and timing study.
